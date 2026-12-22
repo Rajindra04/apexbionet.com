@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A virulent Genotype VII.2 Newcastle disease challenge model in chickens, built on a sequenced field isolate from the 2021 Nepal outbreak, with survival to day 42 as the primary endpoint.">
+  <title>Newcastle disease virus challenge model · Apex Bionet</title>
+  <link rel="icon" href="assets/images/icons/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/images/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
+  <!-- SEO:START -->
+  <link rel="canonical" href="https://apexbionet.com.au/ndv-challenge-model.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Apex Bionet">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:title" content="Newcastle disease virus challenge model · Apex Bionet">
+  <meta property="og:description" content="A virulent Genotype VII.2 Newcastle disease challenge model in chickens, built on a sequenced field isolate from the 2021 Nepal outbreak, with survival to day 42 as the primary endpoint.">
+  <meta property="og:url" content="https://apexbionet.com.au/ndv-challenge-model.html">
+  <meta property="og:image" content="https://apexbionet.com.au/assets/images/web/apexbionet-logo-480.png">
+  <meta property="og:image:width" content="480">
+  <meta property="og:image:height" content="229">
+  <meta property="og:image:alt" content="Apex Bionet logo">
+  <meta name="twitter:card" content="summary">
+  <!-- SEO:END -->
+  <link rel="preload" href="assets/fonts/plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261221l">
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Apex Bionet home">
+        <img class="logo logo--colour" src="assets/images/web/apexbionet-logo-480.png" alt="Apex Bionet Pty Ltd, Maidstone, Victoria" width="480" height="229">
+        <img class="logo logo--white" src="assets/images/web/apexbionet-logo-white-480.png" alt="" aria-hidden="true" width="480" height="229">
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <div class="nav__item has-menu">
+          <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-about">About<svg class="nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="mega mega--compact" id="menu-about">
+            <div class="mega__inner">
+              <div class="mega__intro">
+                <div><h3>About the company</h3><p>Who we are, our advisors, our research partners and investor partnerships.</p></div>
+                <a class="mega__all" href="company.html">About the company <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="mega__list">
+                <a href="company.html"><span class="n">01</span><span><strong>Who we are</strong><small>Our story and what we do</small></span><span class="go" aria-hidden="true">→</span></a><a href="advisors.html"><span class="n">02</span><span><strong>Our advisors</strong><small>Scientific &amp; commercial</small></span><span class="go" aria-hidden="true">→</span></a><a href="partners.html"><span class="n">03</span><span><strong>Our partners</strong><small>Labs, health services &amp; industry</small></span><span class="go" aria-hidden="true">→</span></a><a href="investors.html"><span class="n">04</span><span><strong>Investor and Strategic Partnership</strong><small>Investors and strategic partners</small></span><span class="go" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav__item has-menu is-current">
+          <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-services">Services<svg class="nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="mega mega--cols" id="menu-services">
+            <div class="mega__inner">
+              <div class="mega__intro">
+                <div><h3>Services</h3><p>How we work with partners: five CRO service lines, from assay development to multi-site studies, and testing from our partner laboratories.</p></div>
+                <a class="mega__all" href="services.html">All services <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="mega__list mega__list--groups">
+                <div class="mega__group"><p class="mega__group-h">Our services</p><a href="services.html#assay" data-preview="svc-assay"><span class="n">01</span><span><strong>Assay development</strong><small>qPCR · PCR · NGS</small></span><span class="go" aria-hidden="true">→</span></a><a href="services.html#bioinformatics" data-preview="svc-bioinformatics"><span class="n">02</span><span><strong>Bioinformatics</strong><small>Variants · metagenomics · AMR</small></span><span class="go" aria-hidden="true">→</span></a><a href="services.html#chemistry" data-preview="svc-chemistry"><span class="n">03</span><span><strong>Analytical chemistry</strong><small>HPLC · LC-MS/MS</small></span><span class="go" aria-hidden="true">→</span></a><a href="services.html#coordination" data-preview="svc-coordination"><span class="n">04</span><span><strong>Coordination</strong><small>Multi-site · logistics</small></span><span class="go" aria-hidden="true">→</span></a><a href="services.html#vaccine-trials" data-preview="svc-vaccine"><span class="n">05</span><span><strong>Vaccine R&amp;D and Trials</strong><small>Challenge models · efficacy</small></span><span class="go" aria-hidden="true">→</span></a><a class="mega__sub" href="challenge-models.html" data-preview="svc-vaccine"><span class="n" aria-hidden="true"></span><span><strong>Vaccine challenge models</strong><small>Two models</small></span><span class="go" aria-hidden="true">→</span></a><a class="mega__sub mega__sub2" href="clostridium-challenge-model.html" data-preview="svc-vaccine"><span class="n" aria-hidden="true"></span><span><strong><i>Clostridium perfringens</i></strong><small>Necrotic enteritis</small></span><span class="go" aria-hidden="true">→</span></a><a class="mega__sub mega__sub2" href="ndv-challenge-model.html" data-preview="svc-vaccine"><span class="n" aria-hidden="true"></span><span><strong>Newcastle disease virus</strong><small>Genotype VII.2</small></span><span class="go" aria-hidden="true">→</span></a></div><div class="mega__group"><p class="mega__group-h">Services from our Partners</p><a href="arrl.html" data-preview="prd-arrl"><span class="n">06</span><span><strong>Australian Rickettsial Reference Laboratory</strong><small>Rickettsial &amp; tick-borne</small></span><span class="go" aria-hidden="true">→</span></a><a href="poultry-diagnostics.html" data-preview="prd-poultry"><span class="n">07</span><span><strong>Poultry Disease Diagnostic Services</strong><small>PCR · ELISA · culture + AST</small></span><span class="go" aria-hidden="true">→</span></a></div>
+              </div>
+              <div class="mega__preview" aria-hidden="true"><div class="illus illus--wide" data-illus="svc-assay"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="nav__item has-menu">
+          <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-platforms">Platforms<svg class="nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="mega" id="menu-platforms">
+            <div class="mega__inner">
+              <div class="mega__intro">
+                <div><h3>Our technology platforms</h3><p>What we are building: three platforms, built on sequencing and AI.</p></div>
+                <a class="mega__all" href="platforms.html">All platforms <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="mega__list">
+                <a href="histoveya.html" data-preview="proj-cancer"><span class="n">01</span><span><strong>Histoveya AI</strong><small>Digital pathology · cancer intelligence</small></span><span class="go" aria-hidden="true">→</span></a><a href="platforms.html#veterinary" data-preview="prj-chicken"><span class="n">02</span><span><strong>Veterinary Pathogen Intelligence</strong><small>One sample, 30 to 50 pathogens</small></span><span class="go" aria-hidden="true">→</span></a><a href="platforms.html#vector" data-preview="proj-vector"><span class="n">03</span><span><strong>Vector Intelligence</strong><small>Early warning · Indo-Pacific</small></span><span class="go" aria-hidden="true">→</span></a>
+              </div>
+              <div class="mega__preview" aria-hidden="true"><div class="illus illus--wide" data-illus="proj-cancer"></div></div>
+            </div>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="https://prototype.apexbionet.com.au" target="_blank" rel="noopener">AI Platform</a>
+        <a class="btn btn--primary btn--sm" href="contact.html">Talk to us</a>
+        <button class="nav__toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <script>document.documentElement.classList.add("js")</script>
+    <!-- NEWCASTLE DISEASE VIRUS CHALLENGE MODEL (21 Dec 2026): rebuilt from the owner's standalone file in
+         docs/source-material/2026-12-21-ndv/. Behaviour: assets/js/challenge-model.js (streams, course),
+         charts.js (the two charts) and ndv.js (the calculator). -->
+    <section class="section page-head ccm-head">
+      <div class="wrap">
+        <div class="ccm-hero">
+          <div class="ccm-hero__text">
+            <p class="ps-crumb"><a href="challenge-models.html">Vaccine challenge models</a></p>
+            <h1>Newcastle disease virus challenge model</h1>
+            <p class="lede">A virulent Genotype VII.2 challenge platform for testing Newcastle disease vaccines in chickens, built on a sequenced field isolate from the 2021 Nepal outbreak. Unvaccinated birds die within three to five days, which gives an unambiguous survival endpoint.</p>
+          </div>
+          <figure class="ccm-hero__photo">
+            <img src="assets/images/web/ndv/field-sampling.webp" alt="Two people in protective suits, masks and gloves taking a swab from a chicken in a village coop" width="1200" height="900" fetchpriority="high" decoding="async">
+            <figcaption>Field sampling, Nepal</figcaption>
+          </figure>
+        </div>
+        <div class="ndv-glance">
+          <h2 class="ndv-glance__h">Model at a glance</h2>
+          <dl class="ndv-glance__list"><div><dt>Pathogen</dt><dd>Avian orthoavulavirus 1</dd></div><div><dt>Isolate</dt><dd>GenBank MZ087884.1, Genotype VII.2</dd></div><div><dt>Pathotype</dt><dd>Virulent</dd></div><div><dt>Host</dt><dd><i>Gallus domesticus</i></dd></div><div><dt>Age at challenge</dt><dd>27 to 29 days</dd></div><div><dt>Route</dt><dd>Intramuscular, 0.2&nbsp;mL</dd></div><div><dt>Dose</dt><dd>10<sup>5.3</sup> EID<sub>50</sub></dd></div><div><dt>Endpoint</dt><dd>Survival to day 42</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="components" aria-labelledby="cpx-title">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Components</span>
+          <h2 id="cpx-title">Measurement streams</h2>
+          <p>Select a stream to see how it is measured, or step through the clinical course below.</p>
+        </div>
+        <div class="cpx cpx--plain" data-cpx>
+          <div class="cpx__core">
+            <h3 class="cpx__core-t">Challenge core: Genotype VII.2 inoculation</h3>
+            <p>Both arms are challenged on the same day with the same titrated inoculum, so a candidate is read against a known disease pressure rather than against natural exposure.</p>
+            <ul class="cpx__facts"><li>27 birds, two arms</li><li>Vaccination day 7</li><li>Challenge day 27 to 29</li><li>42-day observation</li></ul>
+          </div>
+          <div class="cpx__item" id="strain" style="--r:2">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="strain-btn" aria-controls="strain-panel"><span class="cpx__n">01</span><span class="cpx__name">Challenge strain</span><span class="cpx__short">Field isolate, sequenced and titrated</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel is-on" id="strain-panel" role="region" aria-labelledby="strain-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">Challenge agent</p>
+                <p class="cpx__title" aria-hidden="true">Challenge strain</p>
+                <p class="cpx__body">The challenge virus is a field isolate recovered from dead birds during the 2021 Newcastle disease outbreak at Goldhunga, Kathmandu Valley. The fusion gene was amplified by tiled PCR, sequenced on Illumina MiSeq, and placed in the Genotype VII.2 clade by maximum likelihood phylogeny. The isolate is propagated in specific pathogen free embryonated eggs and the harvest fluid is titrated for LD<sub>50</sub> following WOAH guidance.</p>
+                <dl class="cpx__reads"><div><dt>Accession</dt><dd>MZ087884.1</dd></div><div><dt>Genotype</dt><dd>VII.2, by maximum likelihood phylogeny</dd></div><div><dt>Propagation</dt><dd>SPF embryonated egg, allantoic harvest</dd></div><div><dt>Titration</dt><dd>LD<sub>50</sub> and EID<sub>50</sub>, WOAH method</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Applied on</span><span>Day 27 to 29</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__item" id="screening" style="--r:3">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="screening-btn" aria-controls="screening-panel"><span class="cpx__n">02</span><span class="cpx__name">Pre-trial pathogen screening</span><span class="cpx__short">Six-agent screen before enrolment</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel" id="screening-panel" role="region" aria-labelledby="screening-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">Enrolment protocol</p>
+                <p class="cpx__title" aria-hidden="true">Pre-trial pathogen screening</p>
+                <p class="cpx__body">Every bird is screened before enrolment so that a death during the trial can be read against the challenge rather than a background infection. Birds enter the study only when PCR is negative for all six agents and serum carries no detectable NDV antibody.</p>
+                <dl class="cpx__reads"><div><dt>PCR panel</dt><dd>NDV, influenza A, infectious bronchitis virus, infectious bursal disease</dd></div><div><dt>Mycoplasma</dt><dd><i>M. gallisepticum</i>, <i>M. synoviae</i></dd></div><div><dt>Serology</dt><dd>NDV nucleoprotein indirect ELISA</dd></div><div><dt>Enrolment rule</dt><dd>Negative on all six, seronegative for NDV</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Sampled on</span><span>Day 0</span><span>Day 1 to 7</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__item" id="clinical" style="--r:4">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="clinical-btn" aria-controls="clinical-panel"><span class="cpx__n">03</span><span class="cpx__name">Clinical monitoring</span><span class="cpx__short">Daily temperature, weight and signs</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel" id="clinical-panel" role="region" aria-labelledby="clinical-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">In-life observation</p>
+                <p class="cpx__title" aria-hidden="true">Clinical monitoring</p>
+                <p class="cpx__body">A veterinarian records body temperature and weight daily for the full 42 days, alongside a sign checklist. Fever is called when temperature rises above the normal band of 105.8 to 106.7&nbsp;&deg;F. In unvaccinated birds the temperature breaks that band two days after challenge, which is the earliest quantitative separation the model gives.</p>
+                <dl class="cpx__reads"><div><dt>Daily measures</dt><dd>Body temperature, body weight</dd></div><div><dt>Fever threshold</dt><dd>Above 106.7&nbsp;&deg;F</dd></div><div><dt>Sign checklist</dt><dd>Greenish diarrhoea, respiratory distress, reduced appetite, ruffled feathers, inactivity, stunted growth</dd></div><div><dt>Humane endpoint</dt><dd>Euthanasia on neck or leg paralysis</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Recorded on</span><span>Daily, day 0 to 42</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__item" id="survival" style="--r:5">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="survival-btn" aria-controls="survival-panel"><span class="cpx__n">04</span><span class="cpx__name">Mortality and survival</span><span class="cpx__short">The primary endpoint</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel" id="survival-panel" role="region" aria-labelledby="survival-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">Primary endpoint</p>
+                <p class="cpx__title" aria-hidden="true">Mortality and survival</p>
+                <p class="cpx__body">Survival is the primary endpoint. The model is lethal and fast: in the published trial every unvaccinated bird died between three and five days after challenge, with no survivors, while every vaccinated bird survived to the end of observation. The separation is complete, so a candidate is scored on a clean binary readout rather than on a partial reduction in loss.</p>
+                <dl class="cpx__reads"><div><dt>Endpoint</dt><dd>Survival at day 42</dd></div><div><dt>Control mortality</dt><dd>13 of 13, 100%</dd></div><div><dt>Time to death</dt><dd>3 to 5 days post-inoculation</dd></div><div><dt>Vaccinated survival</dt><dd>14 of 14, 100%</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Scored on</span><span>Daily</span><span>Day 42 endpoint</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__item" id="serology" style="--r:6">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="serology-btn" aria-controls="serology-panel"><span class="cpx__n">05</span><span class="cpx__name">Serology</span><span class="cpx__short">HI titre and nucleoprotein ELISA</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel" id="serology-panel" role="region" aria-labelledby="serology-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">Immune response</p>
+                <p class="cpx__title" aria-hidden="true">Serology</p>
+                <p class="cpx__body">Haemagglutination inhibition titres are measured against four haemagglutination units in a two-fold serial dilution, following WOAH method. A protective response is counted at a titre of log<sub>2</sub>3 or above. Nucleoprotein ELISA runs in parallel to track the antibody curve.</p>
+                <dl class="cpx__reads"><div><dt>Assay</dt><dd>HI, 4 HA units, two-fold dilution</dd></div><div><dt>Protective titre</dt><dd>&ge; log<sub>2</sub>3</dd></div><div><dt>Parallel assay</dt><dd>NDV nucleoprotein indirect ELISA</dd></div><div><dt>Schedule</dt><dd>Bleed points set in the protocol</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Sampled on</span><span>Before challenge</span><span>Day 42</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__item" id="necropsy" style="--r:7">
+            <h3 class="cpx__head"><button class="cpx__btn" type="button" id="necropsy-btn" aria-controls="necropsy-panel"><span class="cpx__n">06</span><span class="cpx__name">Necropsy and pathology</span><span class="cpx__short">Gross findings, with optional add-ons</span><span class="cpx__icon" aria-hidden="true"></span></button></h3>
+            <div class="cpx__panel" id="necropsy-panel" role="region" aria-labelledby="necropsy-btn">
+              <div class="cpx__text">
+                <p class="cpx__kicker">Terminal assessment</p>
+                <p class="cpx__title" aria-hidden="true">Necropsy and pathology</p>
+                <p class="cpx__body">Birds that die during the trial and birds taken at the endpoint go to necropsy. In unvaccinated birds the published findings were blood clots in the trachea, swollen intestines and damage to nervous tissue, a lesion pattern consistent with a virulent viscerotropic strain. Histopathology and tissue viral load are available as add-ons.</p>
+                <dl class="cpx__reads"><div><dt>Tissues examined</dt><dd>Trachea, intestine, nervous tissue, spleen, proventriculus</dd></div><div><dt>Control findings</dt><dd>Tracheal haemorrhage, intestinal swelling, neural damage</dd></div><div><dt>Optional add-on</dt><dd>H&amp;E histopathology, tissue viral load by RT-PCR</dd></div><div><dt>Archiving</dt><dd>Fixed and frozen tissue retained for sponsor</dd></div></dl>
+                <p class="cpx__days"><span class="cpx__days-k">Collected on</span><span>At death</span><span>Day 42</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cpx__frame" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calendar" aria-labelledby="cc-title">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Study calendar</span>
+          <h2 id="cc-title">Clinical course</h2>
+          <p>A standard run takes six weeks from placement to endpoint. Select a point on the track to see what happens that day and which streams are sampled.</p>
+        </div>
+        <div class="cc" data-course>
+          <ol class="cc-track" aria-label="Study days">
+            <li class="cc-track__day cc-track__day--gap"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="place" aria-pressed="false" aria-controls="cc-place"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">Day 0</span><span class="cc-pick__sub">Placement</span></button></li>
+            <li class="cc-track__day"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="vacc" aria-pressed="false" aria-controls="cc-vacc"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">Day 7</span><span class="cc-pick__sub">Vaccination</span></button></li>
+            <li class="cc-track__day"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="build" aria-pressed="false" aria-controls="cc-build"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">Week 1 to 4</span><span class="cc-pick__sub">Antibody build</span></button></li>
+            <li class="cc-track__day"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="chal" aria-pressed="true" aria-controls="cc-chal"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">Day 27 to 29</span><span class="cc-pick__sub">Challenge</span></button></li>
+            <li class="cc-track__day"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="fever" aria-pressed="false" aria-controls="cc-fever"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">DPI 2</span><span class="cc-pick__sub">Fever onset</span></button></li>
+            <li class="cc-track__day cc-track__day--gap"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="mort" aria-pressed="false" aria-controls="cc-mort"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">DPI 3 to 5</span><span class="cc-pick__sub">Mortality window</span></button></li>
+            <li class="cc-track__day"><span class="cc-track__seg" aria-hidden="true"></span><button class="cc-pick" type="button" data-day="end" aria-pressed="false" aria-controls="cc-end"><span class="cc-pick__pip" aria-hidden="true"></span><span class="cc-pick__lb">Day 42</span><span class="cc-pick__sub">Endpoint</span></button></li>
+          </ol>
+          <p class="sr-only" aria-live="polite" data-course-status></p>
+          <div class="cc-days">
+            <div class="cc-day" id="cc-place" data-day="place">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">Day 0: placement and screening</h3>
+                <p class="cc-day__cap">Day-old chicks are placed and screened so that every bird entering the study is free of the six background agents and carries no NDV antibody.</p>
+                <ul class="cc-points"><li>PCR panel across six agents</li><li>NDV nucleoprotein ELISA</li><li>Baseline weight recorded per bird</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (active)</span></a></li><li class="is-sampled"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (not active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day" id="cc-vacc" data-day="vacc">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">Day 7: vaccination</h3>
+                <p class="cc-day__cap">The test article is given to the vaccinated arms. Controls are left unvaccinated and housed separately. A single dose at this point suits a 45-day broiler cycle.</p>
+                <ul class="cc-points"><li>Route and dose per sponsor protocol</li><li>Dose recorded per bird</li><li>Controls held in a separate pen</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (not active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day" id="cc-build" data-day="build">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">Week 1 to 4: antibody build</h3>
+                <p class="cc-day__cap">Scheduled bleeds track the serological response before challenge, so that protection can later be read against titre rather than survival alone.</p>
+                <ul class="cc-points"><li>HI titre against 4 HA units</li><li>Nucleoprotein ELISA</li><li>Daily weight and temperature</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (not active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day is-on" id="cc-chal" data-day="chal">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">Day 27 to 29: challenge</h3>
+                <p class="cc-day__cap">Both arms receive 0.2&nbsp;mL of Genotype VII.2 virus at 10<sup>5.3</sup> EID<sub>50</sub> by intramuscular injection. Temperature baselines are reset at this point.</p>
+                <ul class="cc-points"><li>Both arms challenged</li><li>Virus titrated immediately before use</li><li>Daily monitoring intensified</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-sampled"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (active)</span></a></li><li class="is-sampled"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (not active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day" id="cc-fever" data-day="fever">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">DPI 2: fever onset</h3>
+                <p class="cc-day__cap">Unvaccinated birds reach 108 degrees Fahrenheit, breaking the normal band of 105.8 to 106.7. Vaccinated birds hold near 106 degrees. This is the earliest quantitative separation the model gives.</p>
+                <ul class="cc-points"><li>First measurable divergence between arms</li><li>Clinical signs begin in controls</li><li>Greenish diarrhoea and respiratory distress recorded</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (active)</span></a></li><li class="is-sampled"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (not active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day" id="cc-mort" data-day="mort">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">DPI 3 to 5: mortality window</h3>
+                <p class="cc-day__cap">The entire unvaccinated group dies inside this window. In the published trial that was 13 of 13 birds, with no survivors and no bird requiring euthanasia on the paralysis criterion.</p>
+                <ul class="cc-points"><li>13 of 13 controls lost</li><li>Necropsy performed on each death</li><li>Vaccinated birds remain clinically normal</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (active)</span></a></li><li class="is-not"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (active)</span></a></li></ol>
+              </div>
+            </div>
+            <div class="cc-day" id="cc-end" data-day="end">
+              <div class="cc-day__main">
+                <h3 class="cc-day__title">Day 42: endpoint</h3>
+                <p class="cc-day__cap">Survivors are weighed, bled and taken to necropsy. The survival fraction per arm is the primary result, read alongside final titre and gross pathology.</p>
+                <ul class="cc-points"><li>Survival fraction reported per arm</li><li>Final HI titre</li><li>Gross pathology and tissue archive</li></ul>
+              </div>
+              <div class="cc-sampled">
+                <p class="cc-sampled__h">Streams active</p>
+                <ol class="cc-sampled__list"><li class="is-not"><a href="#strain" data-cpx-go="strain"><span class="cc-s__n">01</span><span class="cc-s__t">Challenge strain</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#screening" data-cpx-go="screening"><span class="cc-s__n">02</span><span class="cc-s__t">Pre-trial pathogen screening</span><span class="sr-only"> (not active)</span></a></li><li class="is-not"><a href="#clinical" data-cpx-go="clinical"><span class="cc-s__n">03</span><span class="cc-s__t">Clinical monitoring</span><span class="sr-only"> (not active)</span></a></li><li class="is-sampled"><a href="#survival" data-cpx-go="survival"><span class="cc-s__n">04</span><span class="cc-s__t">Mortality and survival</span><span class="sr-only"> (active)</span></a></li><li class="is-sampled"><a href="#serology" data-cpx-go="serology"><span class="cc-s__n">05</span><span class="cc-s__t">Serology</span><span class="sr-only"> (active)</span></a></li><li class="is-sampled"><a href="#necropsy" data-cpx-go="necropsy"><span class="cc-s__n">06</span><span class="cc-s__t">Necropsy and pathology</span><span class="sr-only"> (active)</span></a></li></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="results" aria-labelledby="res-title">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Results</span>
+          <h2 id="res-title">Day-42 endpoint</h2>
+          <p>Figures below come from the published validation trial, in which a thermostable I2 Newcastle disease vaccine was tested against this challenge strain. Separation between arms was complete, with no partial protection to model.</p>
+        </div>
+        <div class="ndv-stats"><div class="ccm-stat"><p class="ccm-stat__v">0%</p><p class="ccm-stat__t">Survival in the unvaccinated challenged group, 13 birds</p></div><div class="ccm-stat"><p class="ccm-stat__v">100%</p><p class="ccm-stat__t">Survival in the vaccinated challenged group, 14 birds</p></div><div class="ccm-stat"><p class="ccm-stat__v">3&ndash;5 d</p><p class="ccm-stat__t">Time from challenge to death in every control bird</p></div><div class="ccm-stat"><p class="ccm-stat__v">108&nbsp;&deg;F</p><p class="ccm-stat__t">Control temperature at two days post-inoculation, against a normal band of 105.8 to 106.7&nbsp;&deg;F</p></div>
+        </div>
+        <div class="ndv-figs">
+          <figure class="vax-fig">
+            <figcaption class="vax-fig__head">Survival after challenge <span>Both arms challenged at 10<sup>5.3</sup> EID<sub>50</sub>, intramuscular</span></figcaption>
+            <svg class="chart" data-chart="lines" viewBox="0 0 560 300" role="img" aria-labelledby="ch-surv-t ch-surv-d"><title id="ch-surv-t">Survival after challenge</title><desc id="ch-surv-d">Unvaccinated birds fall from 100 percent survival to zero between days 3 and 5 after inoculation. Vaccinated birds stay at 100 percent through day 14.</desc><rect class="ch-win" x="133.9" y="32" width="58.6" height="222.0"/><text class="ch-win-t" x="163.1" y="22" text-anchor="middle">Mortality window</text><line class="ch-grid" x1="46" x2="456" y1="254.0" y2="254.0"/><text class="ch-ax" x="38" y="258.0" text-anchor="end">0</text><line class="ch-grid" x1="46" x2="456" y1="198.5" y2="198.5"/><text class="ch-ax" x="38" y="202.5" text-anchor="end">25</text><line class="ch-grid" x1="46" x2="456" y1="143.0" y2="143.0"/><text class="ch-ax" x="38" y="147.0" text-anchor="end">50</text><line class="ch-grid" x1="46" x2="456" y1="87.5" y2="87.5"/><text class="ch-ax" x="38" y="91.5" text-anchor="end">75</text><line class="ch-grid" x1="46" x2="456" y1="32.0" y2="32.0"/><text class="ch-ax" x="38" y="36.0" text-anchor="end">100</text><line class="ch-base" x1="46" x2="456" y1="254.0" y2="254.0"/><text class="ch-ax" x="46.0" y="274" text-anchor="middle">0</text><text class="ch-ax" x="104.6" y="274" text-anchor="middle">2</text><text class="ch-ax" x="163.1" y="274" text-anchor="middle">4</text><text class="ch-ax" x="221.7" y="274" text-anchor="middle">6</text><text class="ch-ax" x="280.3" y="274" text-anchor="middle">8</text><text class="ch-ax" x="338.9" y="274" text-anchor="middle">10</text><text class="ch-ax" x="397.4" y="274" text-anchor="middle">12</text><text class="ch-ax" x="456.0" y="274" text-anchor="middle">14</text><text class="ch-ax ch-ax--title" x="251.0" y="294" text-anchor="middle">Days post-inoculation</text><polyline class="ch-line ch-line--vax" points="46.0,29.0 456.0,29.0" pathLength="1"/><polyline class="ch-line ch-line--unvax" points="46.0,35.0 133.9,35.0" pathLength="1"/><polyline class="ch-line ch-line--unvax" points="192.4,254.0 456.0,254.0" pathLength="1"/><path class="ch-est" d="M133.9 35.0 L192.4 254.0"/><circle class="ch-dot ch-dot--unvax" cx="133.9" cy="35.0" r="3.5"/><circle class="ch-dot ch-dot--unvax" cx="192.4" cy="254.0" r="3.5"/><circle class="ch-dot ch-dot--vax" cx="456.0" cy="29.0" r="3.5"/><g class="ch-lab ch-lab--vax"><text x="465.0" y="33.0">100% survival</text></g><g class="ch-lab ch-lab--unvax"><text x="465.0" y="258.0">0% by DPI 5</text></g><g class="ch-lab ch-lab--unvax"><line x1="251.0" x2="269.0" y1="121.2" y2="121.2"/><text x="277.0" y="125.2">Unvaccinated, n = 13</text></g><g class="ch-lab ch-lab--vax"><line x1="251.0" x2="269.0" y1="143.2" y2="143.2"/><text x="277.0" y="147.2">Vaccinated, n = 14</text></g></svg>
+            <p class="vax-fig__note">The paper reports all 13 control deaths inside days 3 to 5 but not the split between those days, so the descent across the shaded window is drawn as a dashed segment rather than a measured step curve.</p>
+          </figure>
+          <figure class="vax-fig">
+            <figcaption class="vax-fig__head">Body temperature after challenge <span>Daily measurement by a veterinarian</span></figcaption>
+            <svg class="chart" data-chart="lines" viewBox="0 0 560 300" role="img" aria-labelledby="ch-temp-t ch-temp-d"><title id="ch-temp-t">Body temperature after challenge</title><desc id="ch-temp-d">Unvaccinated birds reach 108 degrees Fahrenheit two days after inoculation, above the normal band of 105.8 to 106.7. Vaccinated birds stay near 106 degrees.</desc><rect class="ch-band ch-band--norm" x="52" y="132.9" width="412" height="64.1"/><text class="ch-ax" x="460.0" y="125.9" text-anchor="end">Normal band 105.8 to 106.7 &#176;F</text><line class="ch-grid" x1="52" x2="464" y1="254.0" y2="254.0"/><text class="ch-ax" x="44" y="258.0" text-anchor="end">105</text><line class="ch-grid" x1="52" x2="464" y1="182.8" y2="182.8"/><text class="ch-ax" x="44" y="186.8" text-anchor="end">106</text><line class="ch-grid" x1="52" x2="464" y1="111.5" y2="111.5"/><text class="ch-ax" x="44" y="115.5" text-anchor="end">107</text><line class="ch-grid" x1="52" x2="464" y1="40.2" y2="40.2"/><text class="ch-ax" x="44" y="44.2" text-anchor="end">108</text><line class="ch-base" x1="52" x2="464" y1="254.0" y2="254.0"/><text class="ch-ax" x="52.0" y="274" text-anchor="middle">Challenge</text><text class="ch-ax" x="210.5" y="274" text-anchor="middle">DPI 1</text><text class="ch-ax" x="368.9" y="274" text-anchor="middle">DPI 2</text><text class="ch-ax ch-ax--title" x="258.0" y="294" text-anchor="middle">Days post-inoculation</text><polyline class="ch-line ch-line--unvax" points="52.0,182.8 210.5,118.6 368.9,40.2" pathLength="1"/><polyline class="ch-line ch-line--vax" points="52.0,182.8 210.5,175.6 368.9,182.8" pathLength="1"/><circle class="ch-dot ch-dot--unvax" cx="52.0" cy="182.8" r="4"/><circle class="ch-dot ch-dot--unvax ch-dot--est" cx="210.5" cy="118.6" r="3.5"/><circle class="ch-dot ch-dot--unvax" cx="368.9" cy="40.2" r="4"/><circle class="ch-dot ch-dot--vax" cx="52.0" cy="182.8" r="4"/><circle class="ch-dot ch-dot--vax ch-dot--est" cx="210.5" cy="175.6" r="3.5"/><circle class="ch-dot ch-dot--vax" cx="368.9" cy="182.8" r="4"/><g class="ch-lab ch-lab--unvax"><text x="378.9" y="44.2">108 &#176;F</text></g><g class="ch-lab ch-lab--vax"><text x="378.9" y="186.8">106 &#176;F</text></g><g class="ch-lab ch-lab--unvax"><line x1="64" x2="82" y1="40" y2="40"/><text x="90" y="44">Unvaccinated</text></g><g class="ch-lab ch-lab--vax"><line x1="64" x2="82" y1="58" y2="58"/><text x="90" y="62">Vaccinated</text></g><g class="ch-lab ch-lab--est"><circle class="ch-dot ch-dot--est" cx="73" cy="76" r="3.5"/><text x="90" y="80">Interpolated</text></g></svg>
+            <p class="vax-fig__note">Endpoint temperatures are from the published trial. The day-1 point is interpolated to show the trajectory and is not a measured value.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ndv-calc-sec" id="design" aria-labelledby="calc-title">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Plan</span>
+          <h2 id="calc-title">Design a trial</h2>
+          <p>Set the arms and add-ons you have in mind. The panel works out bird numbers, sampling load and study length, and gives you a summary to paste into an enquiry.</p>
+        </div>
+        <form class="ndv-calc" data-ndv-calc>
+          <div class="ndv-calc__in">
+            <div class="ndv-field">
+              <label for="ndv-arms">Vaccinated arms <span class="ndv-field__hint">one per candidate, dose or schedule</span></label>
+              <div class="ndv-range"><input type="range" id="ndv-arms" data-ndv="arms" min="1" max="4" step="1" value="1"><output class="ndv-val" for="ndv-arms" data-ndv-out="arms">1</output></div>
+            </div>
+            <div class="ndv-field">
+              <label for="ndv-per">Birds per vaccinated arm</label>
+              <div class="ndv-range"><input type="range" id="ndv-per" data-ndv="per" min="8" max="60" step="2" value="14"><output class="ndv-val" for="ndv-per" data-ndv-out="per">14</output></div>
+            </div>
+            <div class="ndv-field">
+              <label for="ndv-ctrl">Unvaccinated control birds <span class="ndv-field__hint">challenged, to confirm the model took</span></label>
+              <div class="ndv-range"><input type="range" id="ndv-ctrl" data-ndv="ctrl" min="6" max="40" step="1" value="13"><output class="ndv-val" for="ndv-ctrl" data-ndv-out="ctrl">13</output></div>
+            </div>
+            <div class="ndv-field">
+              <label for="ndv-cday">Challenge day <span class="ndv-field__hint">days after placement</span></label>
+              <div class="ndv-range"><input type="range" id="ndv-cday" data-ndv="cday" min="21" max="42" step="1" value="28"><output class="ndv-val" for="ndv-cday" data-ndv-out="cday">28</output></div>
+            </div>
+            <div class="ndv-field">
+              <p class="ndv-field__lb">Add-on streams</p>
+              <div class="ndv-checks">
+                <label class="ndv-chk is-on"><input type="checkbox" data-ndv-add="sero" checked> <span>HI and ELISA serology</span></label>
+                <label class="ndv-chk"><input type="checkbox" data-ndv-add="shed"> <span>Oropharyngeal and cloacal shedding</span></label>
+                <label class="ndv-chk"><input type="checkbox" data-ndv-add="histo"> <span>H&amp;E histopathology</span></label>
+                <label class="ndv-chk"><input type="checkbox" data-ndv-add="dose"> <span>Challenge dose-ranging</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="ndv-calc__out">
+            <h3>Indicative study shape</h3>
+            <div class="ndv-outs">
+                <div class="ndv-out"><p class="ndv-out__n" data-ndv-res="birds">27</p><p class="ndv-out__k">Birds in total</p></div>
+                <div class="ndv-out"><p class="ndv-out__n" data-ndv-res="days">42</p><p class="ndv-out__k">Days, placement to endpoint</p></div>
+                <div class="ndv-out"><p class="ndv-out__n" data-ndv-res="pens">2</p><p class="ndv-out__k">Separated pens required</p></div>
+                <div class="ndv-out"><p class="ndv-out__n" data-ndv-res="assays">540</p><p class="ndv-out__k">Scheduled assays and samples</p></div>
+            </div>
+            <label class="sr-only" for="ndv-summary">Summary</label>
+            <textarea class="ndv-summary" id="ndv-summary" rows="18" readonly data-ndv-summary></textarea>
+            <p class="ndv-calc__btns"><button class="btn btn--light" type="button" data-ndv-copy>Copy summary</button><a class="btn btn--outline" href="contact.html">Send to Apex Bionet</a></p>
+            <p class="sr-only" aria-live="polite" data-ndv-status></p>
+            <p class="ndv-calc__note">Counts are planning estimates only. Final bird numbers, statistical power and pricing are confirmed in the written protocol.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="facility" aria-labelledby="fac-title">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Facility</span>
+          <h2 id="fac-title">Where the model runs</h2>
+        </div>
+        <div class="ndv-fac">
+          <p class="ndv-fac__text">Challenge work is carried out at the BIOVAC Nepal animal testing facility in Banepa, with virus isolation, egg propagation and molecular characterisation handled in the adjoining containment laboratory. Sequencing and phylogenetic work sits with the Center for Molecular Dynamics Nepal in Kathmandu.</p>
+          <dl class="ndv-fac__facts"><div><dt>Banepa, Nepal</dt><dd>Animal testing facility</dd></div><div><dt>SPF egg propagation</dt><dd>Virus culture and titration</dd></div><div><dt>Illumina MiSeq</dt><dd>Strain confirmation by F-gene sequencing</dd></div><div><dt>DLS Nepal</dt><dd>Animal ethics oversight</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ccm-close-sec" id="scope">
+      <div class="wrap">
+        <div class="ccm-close">
+          <div class="ccm-close__text">
+            <p class="ccm-note"><strong>Validation note.</strong> The data shown come from a vaccine efficacy challenge trial run at the BIOVAC Nepal animal facility in Banepa, with 27 birds in total across two arms. Group sizes were small, and the trial was designed to test one vaccine candidate rather than to characterise the model across a dose range. Pathogenicity indices (ICPI, IVPI, mean death time) and viral shedding were not measured in that study.</p>
+            <p class="ndv-source">Source: Napit R, Poudel A, Pradhan SM, Manandhar P, Ghaju S, Sharma AN, et al. Newcastle disease burden in Nepal and efficacy of Tablet I2 vaccine in commercial and backyard poultry production. <i>PLoS ONE</i> 2023;18(3):e0280688. <a href="https://doi.org/10.1371/journal.pone.0280688" target="_blank" rel="noopener">doi.org/10.1371/journal.pone.0280688</a></p>
+            <p class="ndv-scope">Tell us the candidate, the vaccination schedule and the arms you need, and we will come back with a protocol, bird numbers and a quotation. Dose-ranging, mucosal shedding and histopathology can be added to the base package.</p>
+            <p class="ccm-close__cta"><a class="btn btn--primary" href="contact.html">Scope a trial</a><a class="vax-more" href="clostridium-challenge-model.html">See the <i>Clostridium perfringens</i> model <span aria-hidden="true">&rarr;</span></a></p>
+          </div>
+          <div class="vax-partner vax-partner--plain">
+            <span class="vax-partner__meta">Model holder</span>
+            <span class="vax-partner__name">BIOVAC Nepal Pvt. Ltd.</span>
+            <span class="vax-partner__desc">The challenge isolate and the animal facility sit with BIOVAC Nepal in Banepa, working with the Center for Molecular Dynamics Nepal on sequencing and strain characterisation. Apex Bionet handles sponsor contracting and reporting.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__brand" href="index.html" aria-label="Apex Bionet home"><img class="logo" src="assets/images/web/apexbionet-logo-white-480.png" alt="Apex Bionet Pty Ltd" width="480" height="229" loading="lazy" decoding="async"></a>
+          <p style="margin:0 0 1rem;max-width:22rem">
+            Genomics and AI tools for human, animal and environmental health. CRO services, platforms and diagnostics from Maidstone, Victoria.
+          </p>
+          <p class="small" style="margin:0">ACN 702 264 140</p>
+        </div>
+        <div>
+          <h2 class="footer__head">Explore</h2>
+          <a href="company.html">About the company</a>
+          <a href="advisors.html">Our advisors</a>
+          <a href="partners.html">Our partners</a>
+          <a href="investors.html">Investor and Strategic Partnership</a>
+        </div>
+        <div>
+          <h2 class="footer__head">Services</h2>
+          <a href="services.html#assay">Assay development</a>
+          <a href="services.html#bioinformatics">Bioinformatics</a>
+          <a href="services.html#chemistry">Analytical chemistry</a>
+          <a href="services.html#coordination">Coordination</a>
+          <a href="services.html#vaccine-trials">Vaccine R&amp;D and Trials</a>
+          <a href="challenge-models.html">Vaccine challenge models</a>
+          <h3 class="footer__sub">Services from our Partners</h3>
+          <a href="arrl.html">Australian Rickettsial Reference Laboratory</a>
+          <a href="poultry-diagnostics.html">Poultry Disease Diagnostic Services</a>
+        </div>
+        <div>
+          <h2 class="footer__head">Platforms</h2>
+          <a href="histoveya.html">Histoveya AI</a>
+          <a href="platforms.html#veterinary">Veterinary Pathogen Intelligence</a>
+          <a href="platforms.html#vector">Vector Intelligence</a>
+          <a href="https://prototype.apexbionet.com.au" target="_blank" rel="noopener">AI Platform</a>
+        </div>
+        <div>
+          <h2 class="footer__head">Contact</h2>
+          <a href="mailto:info@apexbionet.com.au">info@apexbionet.com.au</a>
+          <a href="tel:+61450936008">+61 450 936 008</a>
+          <a href="contact.html">Contact form</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Apex Bionet Pty Ltd · Maidstone, Victoria, Australia</span>
+        <span>Field network · Australia &amp; the Indo-Pacific</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/vendor/gsap/gsap.min.js" defer></script>
+  <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/gsap/SplitText.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js?v=20261221l" defer></script>
+  <script src="assets/js/charts.js?v=20261221l" defer></script>
+  <script src="assets/js/challenge-model.js?v=20261221l" defer></script>
+  <script src="assets/js/ndv.js?v=20261221l" defer></script>
+  <script src="assets/js/motion.js?v=20261221l" defer></script>
+</body>
+</html>
